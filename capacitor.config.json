@@ -1,7 +1,1 @@
-      - name: Install Capacitor & Generate Android Project
-        run: |
-          npm install
-          rm -f capacitor.config.json
-          npx cap init "Play Box : 21 in 1" com.playbox.offlinegames --web-dir=www
-          npx cap add android
-          npx cap sync android
+
