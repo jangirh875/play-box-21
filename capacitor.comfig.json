@@ -1,0 +1,11 @@
+{
+  "appId": "com.playbox.offlinegames",
+  "appName": "Play Box : 21 in 1",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
