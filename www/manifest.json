@@ -1,0 +1,9 @@
+{
+  "name": "Play Box : 21 in 1",
+  "short_name": "Play Box : 21 in 1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5"
+}
